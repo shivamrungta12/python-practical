@@ -1,0 +1,89 @@
+{
+    "threshold": 60,
+    "summary": {
+        "overall": {
+            "count": 12,
+            "mean": 69.5,
+            "min": 38,
+            "max": 95
+        },
+        "by_branch": {
+            "CSE": {
+                "count": 5,
+                "mean": 70.8,
+                "min": 45,
+                "max": 95
+            },
+            "ECE": {
+                "count": 4,
+                "mean": 71.5,
+                "min": 54,
+                "max": 91
+            },
+            "ME": {
+                "count": 3,
+                "mean": 64.67,
+                "min": 38,
+                "max": 84
+            }
+        }
+    },
+    "records": [
+        {
+            "ID": 1,
+            "Name": "Asha",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Meena",
+            "Branch": "ME",
+            "Score": 72,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Kiran",
+            "Branch": "ECE",
+            "Score": 91,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Fatima",
+            "Branch": "CSE",
+            "Score": 67,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Priya",
+            "Branch": "ECE",
+            "Score": 79,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Neha",
+            "Branch": "ME",
+            "Score": 84,
+            "Status": "Pass"
+        },
+        {
+            "ID": 11,
+            "Name": "Vikram",
+            "Branch": "CSE",
+            "Score": 95,
+            "Status": "Pass"
+        },
+        {
+            "ID": 12,
+            "Name": "Divya",
+            "Branch": "ECE",
+            "Score": 62,
+            "Status": "Pass"
+        }
+    ]
+}

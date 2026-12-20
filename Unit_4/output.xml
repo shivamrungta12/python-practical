@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students threshold="60">
+  <student id="1">
+    <name>Asha</name>
+    <branch>CSE</branch>
+    <score>88</score>
+    <status>Pass</status>
+  </student>
+  <student id="3">
+    <name>Meena</name>
+    <branch>ME</branch>
+    <score>72</score>
+    <status>Pass</status>
+  </student>
+  <student id="5">
+    <name>Kiran</name>
+    <branch>ECE</branch>
+    <score>91</score>
+    <status>Pass</status>
+  </student>
+  <student id="6">
+    <name>Fatima</name>
+    <branch>CSE</branch>
+    <score>67</score>
+    <status>Pass</status>
+  </student>
+  <student id="8">
+    <name>Priya</name>
+    <branch>ECE</branch>
+    <score>79</score>
+    <status>Pass</status>
+  </student>
+  <student id="10">
+    <name>Neha</name>
+    <branch>ME</branch>
+    <score>84</score>
+    <status>Pass</status>
+  </student>
+  <student id="11">
+    <name>Vikram</name>
+    <branch>CSE</branch>
+    <score>95</score>
+    <status>Pass</status>
+  </student>
+  <student id="12">
+    <name>Divya</name>
+    <branch>ECE</branch>
+    <score>62</score>
+    <status>Pass</status>
+  </student>
+</students>
